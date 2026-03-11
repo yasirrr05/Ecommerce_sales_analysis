@@ -1,0 +1,218 @@
+-- CREATE TABLE sales (
+--     invoice_no VARCHAR(20),
+--     stock_code VARCHAR(20),
+--     description TEXT,
+--     quantity INTEGER,
+--     invoice_date TIMESTAMP,
+--     unit_price DECIMAL(10,2),
+--     customer_id VARCHAR(20),
+--     country VARCHAR(50)
+-- );
+
+-- INSERT INTO sales (invoice_no, stock_code, description, quantity, invoice_date, unit_price, customer_id, country) VALUES
+-- ('536365', '85123A', 'WHITE HANGING HEART T-LIGHT HOLDER', 6, '2010-12-01 08:26:00', 2.55, '17850', 'United Kingdom'),
+-- ('536365', '71053', 'WHITE METAL LANTERN', 6, '2010-12-01 08:26:00', 3.39, '17850', 'United Kingdom'),
+-- ('536365', '84406B', 'CREAM CUPID HEARTS COAT HANGER', 8, '2010-12-01 08:26:00', 2.75, '17850', 'United Kingdom'),
+-- ('536365', '84029G', 'KNITTED UNION FLAG HOT WATER BOTTLE', 6, '2010-12-01 08:26:00', 3.39, '17850', 'United Kingdom'),
+-- ('536365', '84029E', 'RED WOOLLY HOTTIE WHITE HEART', 6, '2010-12-01 08:26:00', 3.39, '17850', 'United Kingdom'),
+-- ('536365', '22752', 'SET 7 BABUSHKA NESTING BOXES', 2, '2010-12-01 08:26:00', 7.65, '17850', 'United Kingdom'),
+-- ('536365', '21730', 'GLASS STAR FROSTED T-LIGHT HOLDER', 6, '2010-12-01 08:26:00', 4.25, '17850', 'United Kingdom'),
+-- ('536366', '22633', 'HAND WARMER UNION JACK', 6, '2010-12-01 08:28:00', 1.85, '17850', 'United Kingdom'),
+-- ('536366', '22632', 'HAND WARMER RED POLKA DOT', 6, '2010-12-01 08:28:00', 1.85, '17850', 'United Kingdom'),
+-- ('536367', '84879', 'ASSORTED COLOUR BIRD ORNAMENT', 32, '2010-12-01 08:34:00', 1.69, '13047', 'United Kingdom'),
+-- ('536367', '22745', 'POPPY''S PLAYHOUSE BEDROOM', 6, '2010-12-01 08:34:00', 2.10, '13047', 'United Kingdom'),
+-- ('536367', '22748', 'POPPY''S PLAYHOUSE KITCHEN', 6, '2010-12-01 08:34:00', 2.10, '13047', 'United Kingdom'),
+-- ('536367', '22749', 'FELTCRAFT PRINCESS CHARLOTTE DOLL', 8, '2010-12-01 08:34:00', 3.75, '13047', 'United Kingdom'),
+-- ('536367', '22310', 'IVORY KNITTED MUG COSY', 6, '2010-12-01 08:34:00', 1.65, '13047', 'United Kingdom'),
+-- ('536367', '84969', 'BOX OF 6 ASSORTED COLOUR TEASPOONS', 6, '2010-12-01 08:34:00', 4.25, '13047', 'United Kingdom'),
+-- ('536367', '22623', 'BOX OF VINTAGE JIGSAW BLOCKS', 3, '2010-12-01 08:34:00', 4.95, '13047', 'United Kingdom'),
+-- ('536367', '22622', 'BOX OF VINTAGE ALPHABET BLOCKS', 2, '2010-12-01 08:34:00', 9.95, '13047', 'United Kingdom'),
+-- ('536367', '21754', 'HOME BUILDING BLOCK WORD', 3, '2010-12-01 08:34:00', 5.95, '13047', 'United Kingdom'),
+-- ('536368', '22960', 'JAM MAKING SET WITH JARS', 6, '2010-12-01 12:34:00', 4.25, '12583', 'France'),
+-- ('536368', '22913', 'NATURAL SLATE HEART CHALKBOARD', 12, '2010-12-01 12:34:00', 4.25, '12583', 'France'),
+-- ('536368', '22914', 'COPPER STAR WALL DECORATION', 12, '2010-12-01 12:34:00', 4.95, '12583', 'France'),
+-- ('536369', '21756', 'BATH BUILDING BLOCK WORD', 3, '2010-12-01 12:38:00', 5.95, '13748', 'United Kingdom'),
+-- ('536369', '21757', 'LOVE BUILDING BLOCK WORD', 9, '2010-12-01 12:38:00', 5.95, '13748', 'United Kingdom'),
+-- ('536369', '22119', 'PEACE WOODEN BLOCK LETTERS', 4, '2010-12-01 12:38:00', 5.95, '13748', 'United Kingdom'),
+-- ('536370', '22728', 'ALARM CLOCK BAKELIKE PINK', 24, '2010-12-01 12:40:00', 3.75, '12431', 'Australia'),
+-- ('536370', '22727', 'ALARM CLOCK BAKELIKE RED', 24, '2010-12-01 12:40:00', 3.75, '12431', 'Australia'),
+-- ('536370', '22726', 'ALARM CLOCK BAKELIKE GREEN', 12, '2010-12-01 12:40:00', 3.75, '12431', 'Australia'),
+-- ('536371', '22086', 'PAPER CHAIN KIT 50''S CHRISTMAS', 80, '2010-12-01 14:32:00', 2.55, '14096', 'United Kingdom'),
+-- ('536371', '21755', 'LOVE BUILDING BLOCK WORD', 6, '2010-12-01 14:32:00', 5.95, '14096', 'United Kingdom'),
+-- ('536372', '22492', 'MINI PAINT SET VINTAGE', 36, '2010-12-01 14:35:00', 0.65, '12756', 'Germany'),
+-- ('536372', '84347', 'ROTATING SILVER ANGELS T-LIGHT HLDR', 6, '2010-12-01 14:35:00', 2.55, '12756', 'Germany'),
+-- ('536372', '84945', 'MULTI COLOUR SILVER T-LIGHT HOLDER', 12, '2010-12-01 14:35:00', 0.85, '12756', 'Germany'),
+-- ('536372', '22111', 'RIBBON REEL STRIPES DESIGN', 10, '2010-12-01 14:35:00', 1.25, '12756', 'Germany'),
+-- ('536373', '21791', 'VINTAGE HEADS AND TAILS CARD GAME', 60, '2010-12-01 17:25:00', 1.25, '14688', 'United Kingdom'),
+-- ('536373', '22139', 'RETROSPOT TEA SET CERAMIC 11 PC', 23, '2010-12-01 17:25:00', 4.95, '14688', 'United Kingdom'),
+-- ('536373', '22423', 'REGENCY CAKESTAND 3 TIER', 4, '2010-12-01 17:25:00', 12.75, '14688', 'United Kingdom'),
+-- ('536374', '22980', 'PANTRY SCRUBBING BRUSH', 10, '2010-12-02 09:01:00', 1.25, '14527', 'United Kingdom'),
+-- ('536374', '21212', 'PACK OF 72 RETROSPOT CAKE CASES', 24, '2010-12-02 09:01:00', 0.42, '14527', 'United Kingdom'),
+-- ('536374', '22551', 'PLASTERS IN TIN CIRCUS PARADE', 24, '2010-12-02 09:01:00', 1.65, '14527', 'United Kingdom'),
+-- ('536375', '22900', 'SET 2 TEA TOWELS I LOVE LONDON', 10, '2010-12-02 09:26:00', 2.95, '14646', 'United Kingdom'),
+-- ('536375', '23199', 'JUMBO BAG PINK POLKADOT', 10, '2010-12-02 09:26:00', 1.95, '14646', 'United Kingdom'),
+-- ('536376', '22139', 'RETROSPOT TEA SET CERAMIC 11 PC', 6, '2010-12-02 09:30:00', 4.95, '13256', 'United Kingdom'),
+-- ('536376', '21733', 'RED HANGING HEART T-LIGHT HOLDER', 6, '2010-12-02 09:30:00', 2.55, '13256', 'United Kingdom'),
+-- ('536377', '48173C', 'DOOR MAT BLACK FLOCK', 10, '2010-12-02 09:45:00', 5.95, '16422', 'United Kingdom'),
+-- ('536377', '20665', 'RED SPOTTY PAPER NAPKINS', 12, '2010-12-02 09:45:00', 0.85, '16422', 'United Kingdom'),
+-- ('536378', '22111', 'RIBBON REEL STRIPES DESIGN', 12, '2010-12-02 11:45:00', 1.25, '15749', 'United Kingdom'),
+-- ('536378', '21479', 'WHITE SKULL HOT WATER BOTTLE', 4, '2010-12-02 11:45:00', 4.25, '15749', 'United Kingdom'),
+-- ('536379', '21080', 'SET/6 RED SPOTTY PAPER CUPS', 12, '2010-12-02 12:01:00', 0.85, '14075', 'United Kingdom'),
+-- ('536379', '21094', 'SET/6 RED SPOTTY PAPER PLATES', 12, '2010-12-02 12:01:00', 0.85, '14075', 'United Kingdom'),
+-- ('536380', '20719', 'WOODEN PICTURE FRAME WHITE FINISH', 4, '2010-12-02 12:23:00', 2.10, '17704', 'United Kingdom'),
+-- ('536380', '22386', 'JUMBO BAG PINK POLKADOT', 10, '2010-12-02 12:23:00', 1.95, '17704', 'United Kingdom'),
+-- ('536381', '22914', 'COPPER STAR WALL DECORATION', 12, '2010-12-03 08:34:00', 4.95, '15311', 'EIRE'),
+-- ('536381', '22556', 'PLASTERS IN TIN STRONGMAN', 24, '2010-12-03 08:34:00', 1.65, '15311', 'EIRE'),
+-- ('536382', '84692', 'BOX OF 6 VINTAGE ROLLING PINS', 6, '2010-12-03 08:35:00', 4.95, '12433', 'Spain'),
+-- ('536382', '22556', 'PLASTERS IN TIN STRONGMAN', 12, '2010-12-03 08:35:00', 1.65, '12433', 'Spain'),
+-- ('536383', '84879', 'ASSORTED COLOUR BIRD ORNAMENT', 96, '2010-12-03 09:15:00', 1.69, '17548', 'United Kingdom'),
+-- ('536383', '23275', 'LUNCH BAG DOLLY GIRL DESIGN', 24, '2010-12-03 09:15:00', 1.65, '17548', 'United Kingdom'),
+-- ('536384', '22197', 'SMALL POPCORN HOLDER', 12, '2010-12-03 09:37:00', 0.72, '13408', 'United Kingdom'),
+-- ('536384', '21931', 'JUMBO STORAGE BAG SUKI', 10, '2010-12-03 09:37:00', 1.95, '13408', 'United Kingdom'),
+-- ('536385', '22616', 'PACK OF 12 LONDON TISSUES', 12, '2010-12-03 10:03:00', 0.42, '17511', 'United Kingdom'),
+-- ('536385', '21977', 'PACK OF 60 PINK PAISLEY CAKE CASES', 24, '2010-12-03 10:03:00', 0.55, '17511', 'United Kingdom'),
+-- ('536386', '21034', 'RED RETROSPOT CUP', 12, '2010-12-03 10:08:00', 0.85, '16684', 'United Kingdom'),
+-- ('536386', '21035', 'RED RETROSPOT PLATE', 12, '2010-12-03 10:08:00', 0.85, '16684', 'United Kingdom'),
+-- ('536387', '84077', 'WORLD WAR 2 GLIDERS ASSTD DESIGNS', 48, '2010-12-03 11:15:00', 0.21, '13590', 'United Kingdom'),
+-- ('536387', '22616', 'PACK OF 12 LONDON TISSUES', 24, '2010-12-03 11:15:00', 0.42, '13590', 'United Kingdom'),
+-- ('536388', '22899', 'CHILDREN''S APRON DOLLY GIRL', 6, '2010-12-03 11:33:00', 2.10, '17677', 'United Kingdom'),
+-- ('536388', '23254', 'CHILDRENS CUTLERY DOLLY GIRL', 4, '2010-12-03 11:33:00', 4.15, '17677', 'United Kingdom'),
+-- ('536389', '22178', 'VICTORIAN GLASS HANGING T-LIGHT', 15, '2010-12-03 11:41:00', 2.55, '16311', 'United Kingdom'),
+-- ('536389', '22177', 'RECIPE BOX PANTRY YELLOW DESIGN', 10, '2010-12-03 11:41:00', 1.95, '16311', 'United Kingdom'),
+-- ('536390', '20665', 'RED SPOTTY PAPER NAPKINS', 48, '2010-12-03 12:55:00', 0.85, '12901', 'Netherlands'),
+-- ('536390', '20719', 'WOODEN PICTURE FRAME WHITE FINISH', 10, '2010-12-03 12:55:00', 2.10, '12901', 'Netherlands'),
+-- ('536391', '22111', 'RIBBON REEL STRIPES DESIGN', 6, '2010-12-03 13:04:00', 1.25, '17781', 'United Kingdom'),
+-- ('536391', '21212', 'PACK OF 72 RETROSPOT CAKE CASES', 12, '2010-12-03 13:04:00', 0.42, '17781', 'United Kingdom'),
+-- ('536392', '23209', 'PINK CHERRY LIGHTS', 12, '2010-12-03 13:23:00', 4.25, '13705', 'United Kingdom'),
+-- ('536392', '23199', 'JUMBO BAG PINK POLKADOT', 6, '2010-12-03 13:23:00', 1.95, '13705', 'United Kingdom'),
+-- ('536393', '22659', 'SPACEBOY LUNCH BOX', 12, '2010-12-03 13:55:00', 1.95, '13055', 'United Kingdom'),
+-- ('536393', '22112', 'CHOCOLATE HOT WATER BOTTLE', 6, '2010-12-03 13:55:00', 4.95, '13055', 'United Kingdom'),
+-- ('536394', '22728', 'ALARM CLOCK BAKELIKE PINK', 4, '2010-12-05 10:43:00', 3.75, '14527', 'United Kingdom'),
+-- ('536394', '22727', 'ALARM CLOCK BAKELIKE RED', 4, '2010-12-05 10:43:00', 3.75, '14527', 'United Kingdom'),
+-- ('536395', '22960', 'JAM MAKING SET WITH JARS', 12, '2010-12-05 11:00:00', 4.25, '15098', 'United Kingdom'),
+-- ('536395', '23245', 'SET OF 3 REGENCY CAKE TINS', 6, '2010-12-05 11:00:00', 4.95, '15098', 'United Kingdom'),
+-- ('536396', '22659', 'SPACEBOY LUNCH BOX', 24, '2010-12-05 13:20:00', 1.95, '17978', 'United Kingdom'),
+-- ('536396', '22657', 'SPACEBOY CLOCK', 8, '2010-12-05 13:20:00', 3.75, '17978', 'United Kingdom'),
+-- ('536397', '22960', 'JAM MAKING SET WITH JARS', 6, '2010-12-05 14:32:00', 4.25, '12662', 'Germany'),
+-- ('536397', '21212', 'PACK OF 72 RETROSPOT CAKE CASES', 24, '2010-12-05 14:32:00', 0.42, '12662', 'Germany'),
+-- ('536398', '22386', 'JUMBO BAG PINK POLKADOT', 12, '2010-12-05 15:19:00', 1.95, '16333', 'United Kingdom'),
+-- ('536398', '21730', 'GLASS STAR FROSTED T-LIGHT HOLDER', 12, '2010-12-05 15:19:00', 4.25, '16333', 'United Kingdom'),
+-- ('536399', '23084', 'RABBIT NIGHT LIGHT', 48, '2010-12-05 15:59:00', 1.79, '15804', 'United Kingdom'),
+-- ('536399', '23077', 'DOUGHNUT LIP GLOSS', 12, '2010-12-05 15:59:00', 0.85, '15804', 'United Kingdom'),
+-- ('536400', '22197', 'SMALL POPCORN HOLDER', 48, '2010-12-06 09:32:00', 0.72, '13113', 'United Kingdom'),
+-- ('536400', '22556', 'PLASTERS IN TIN STRONGMAN', 48, '2010-12-06 09:32:00', 1.65, '13113', 'United Kingdom'),
+-- ('536401', '23166', 'MEDIUM CERAMIC TOP STORAGE JAR', 74, '2010-12-06 09:49:00', 1.04, '12415', 'Australia'),
+-- ('536401', '21915', 'RED  HARMONICA IN BOX', 12, '2010-12-06 09:49:00', 1.25, '12415', 'Australia'),
+-- ('536402', '22111', 'RIBBON REEL STRIPES DESIGN', 10, '2010-12-06 10:04:00', 1.25, '17677', 'United Kingdom'),
+-- ('536402', '21212', 'PACK OF 72 RETROSPOT CAKE CASES', 20, '2010-12-06 10:04:00', 0.42, '17677', 'United Kingdom'),
+-- ('536403', '22556', 'PLASTERS IN TIN STRONGMAN', 12, '2010-12-06 10:28:00', 1.65, '13135', 'United Kingdom'),
+-- ('536403', '22551', 'PLASTERS IN TIN CIRCUS PARADE', 12, '2010-12-06 10:28:00', 1.65, '13135', 'United Kingdom');
+
+-- -- Check row count
+-- SELECT COUNT(*) FROM sales;
+
+-- -- See your data
+-- SELECT * FROM sales LIMIT 10;
+
+-- -- Business Overview Dashboard
+-- SELECT 
+--     COUNT(DISTINCT invoice_no) as total_orders,
+--     COUNT(DISTINCT customer_id) as total_customers,
+--     COUNT(DISTINCT country) as countries_served,
+--     ROUND(SUM(quantity * unit_price)::NUMERIC, 2) as total_revenue,
+--     ROUND(AVG(quantity * unit_price)::NUMERIC, 2) as avg_transaction_value
+-- FROM sales
+-- WHERE quantity > 0 AND unit_price > 0;
+
+-- -- Which products make us the most money?
+-- SELECT 
+--     description,
+--     SUM(quantity) as units_sold,
+--     ROUND(SUM(quantity * unit_price)::NUMERIC, 2) as total_revenue,
+--     COUNT(DISTINCT customer_id) as unique_customers
+-- FROM sales
+-- WHERE quantity > 0 AND unit_price > 0
+-- GROUP BY description
+-- ORDER BY total_revenue DESC
+-- LIMIT 5;
+
+-- --How does revenue trend day by day?
+-- SELECT 
+--     DATE(invoice_date) as sale_date,
+--     COUNT(DISTINCT invoice_no) as orders,
+--     COUNT(DISTINCT customer_id) as customers,
+--     ROUND(SUM(quantity * unit_price)::NUMERIC, 2) as revenue
+-- FROM sales
+-- WHERE quantity > 0 AND unit_price > 0
+-- GROUP BY DATE(invoice_date)
+-- ORDER BY sale_date;
+
+-- -- Who are our most valuable customers?
+-- WITH customer_value AS (
+--     SELECT 
+--         customer_id,
+--         country,
+--         SUM(quantity * unit_price) as total_spent,
+--         COUNT(DISTINCT invoice_no) as num_orders
+--     FROM sales
+--     WHERE quantity > 0 AND unit_price > 0
+--     GROUP BY customer_id, country
+-- )
+-- SELECT 
+--     CASE 
+--         WHEN total_spent > 200 THEN 'VIP (>$200)'
+--         WHEN total_spent > 100 THEN 'High Value ($100-200)'
+--         WHEN total_spent > 50 THEN 'Medium Value ($50-100)'
+--         ELSE 'Low Value (<$50)'
+--     END as customer_segment,
+--     COUNT(*) as num_customers,
+--     ROUND(AVG(total_spent)::NUMERIC, 2) as avg_lifetime_value,
+--     ROUND(SUM(total_spent)::NUMERIC, 2) as segment_revenue
+-- FROM customer_value
+-- GROUP BY customer_segment
+-- ORDER BY segment_revenue DESC;
+
+-- -- Do we sell more cheap items or expensive items?
+-- SELECT 
+--     CASE 
+--         WHEN unit_price < 2 THEN 'Budget (<$2)'
+--         WHEN unit_price < 5 THEN 'Economy ($2-5)'
+--         WHEN unit_price < 10 THEN 'Standard ($5-10)'
+--         ELSE 'Premium (>$10)'
+--     END as price_category,
+--     COUNT(*) as num_transactions,
+--     SUM(quantity) as total_units,
+--     ROUND(SUM(quantity * unit_price)::NUMERIC, 2) as revenue
+-- FROM sales
+-- WHERE quantity > 0 AND unit_price > 0
+-- GROUP BY price_category
+-- ORDER BY revenue DESC;
+
+-- -- Which countries generate most revenue?
+-- SELECT 
+--     country,
+--     COUNT(DISTINCT customer_id) as num_customers,
+--     COUNT(DISTINCT invoice_no) as num_orders,
+--     ROUND(SUM(quantity * unit_price)::NUMERIC, 2) as revenue,
+--     ROUND(100.0 * SUM(quantity * unit_price) / 
+--           (SELECT SUM(quantity * unit_price) FROM sales 
+--            WHERE quantity > 0 AND unit_price > 0), 2) as pct_of_revenue
+-- FROM sales
+-- WHERE quantity > 0 AND unit_price > 0
+-- GROUP BY country
+-- ORDER BY revenue DESC;
+
+
+-- SELECT 
+--     invoice_no,
+--     stock_code,
+--     description,
+--     quantity,
+--     invoice_date,
+--     unit_price,
+--     customer_id,
+--     country,
+--     (quantity * unit_price) as transaction_value
+-- FROM sales
+-- WHERE quantity > 0 AND unit_price > 0
+-- ORDER BY invoice_date;
